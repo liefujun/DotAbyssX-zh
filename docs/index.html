@@ -440,6 +440,8 @@
 
 const REPO = 'liefujun/DotAbyssX-zh';
 
+const UPDATED = { 'v1.19.1': '2026-12-17' };
+
 
 
 function parseVersion(tag) {
@@ -524,7 +526,7 @@ function renderRelease(rel, isLatest) {
 
     + '</div>'
 
-    + '<div class="release-date">发布于 ' + fmtDate(rel.published_at || rel.created_at) + '</div>';
+    + '<div class="release-date">' + (UPDATED[rel.tag_name] ? '更新于 ' + UPDATED[rel.tag_name] + '（原发布于 ' + fmtDate(rel.published_at || rel.created_at) + '）' : '发布于 ' + fmtDate(rel.published_at || rel.created_at)) + '</div>';
 
   apks.forEach(a => html += renderAsset(a, false));
 
