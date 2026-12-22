@@ -370,7 +370,7 @@
 
         <li>下载最新版本的 <code>.apk</code> 文件并安装（包名为 <code>jp.co.fanzagames.dotabyss_x_a.mod</code>，可与官方原版共存）。</li>
 
-        <li><b>v1.20.1 已适配官方 1.20.1</b>：novel 1,585（+17，新角色「芭莲特」剧情与活动剧情）全部简体化；新增 9 张 masterdata 表、补译 620 条新词条与 167 条 UI 文本；SafeMdt 兜底支持任意 <code>{…}</code> 占位符模板与更多 TMP 入口，修复换节点后部分汉化失效；直接覆盖安装即可。</li>
+        <li><b>v1.20.2 已适配官方 1.20.2</b>：代码热修适配（versionCode 42）；novel 1,585 全部简体化；合并上游 <code>m_texts</code>/<code>ui_texts</code> +177 条并补译 11 条新词条；SafeMdt 按 1.20.2 interop 重编译，flat 兜底 22,038 条；直接覆盖 v1.20.1 安装即可。</li>
 
         <li>如果你从 v1.14.6 / v1.15.0 升级后遇到 NativeLoader / 旧 interop 问题，可删除 <code>Android/data/jp.co.fanzagames.dotabyss_x_a.mod/files/MelonLoader/</code>（保留 <code>UnityCache</code>）后再启动。</li>
 
@@ -396,7 +396,7 @@
 
         <li>下载全部 4 个分卷：<code>UnityCache.zip.part01</code> ~ <code>part04</code>，放在同一目录。</li>
 
-        <li>v1.20.1 可沿用旧版 v1.14.6 / v1.15.0 / 1.16.x 的 UnityCache 分卷，新角色与活动资源首次进入时自动下载。</li>
+        <li>v1.20.2 可沿用旧版 v1.14.6 / v1.15.0 / 1.16.x 的 UnityCache 分卷，新角色与活动资源首次进入时自动下载。</li>
 
         <li>合并分卷：</li>
 
@@ -440,7 +440,7 @@
 
 const REPO = 'liefujun/DotAbyssX-zh';
 
-const UPDATED = { 'v1.19.1': '2026-12-17', 'v1.20.1': '2026-12-21' };
+const UPDATED = { 'v1.19.1': '2026-12-17', 'v1.20.1': '2026-12-21', 'v1.20.2': '2026-12-22' };
 
 
 
